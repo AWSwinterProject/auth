@@ -17,6 +17,7 @@ public class SessionConfig {
         serializer.setUseHttpOnlyCookie(true);
 
         // 🔥 CORS 환경에서 필수
+        // 세션관련 이슈 해결
         serializer.setSameSite("lax");
 
   
